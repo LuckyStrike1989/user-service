@@ -23,7 +23,7 @@ spec:
    spec:
      containers:
        - name: user-service
-         image: luckystrike1989/user-service:sha-f0a73f1
+         image: luckystrike1989/user-service:sha-4ac85f7
          imagePullPolicy: Always
          ports:
            - containerPort: 8082
