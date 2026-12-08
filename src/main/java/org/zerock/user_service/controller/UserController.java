@@ -14,7 +14,7 @@ public class UserController {
 
   @GetMapping("hello")
  public String[] hello() {
-     return new String[]{"Hello", "User",  "Service", "Updated"};
+     return new String[]{"Hello", "User",  "Service", "Updated", "Updated 2"};
  }
 }
 
